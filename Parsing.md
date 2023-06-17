@@ -9,7 +9,7 @@ public static void main(String[] args) {
 }
 ```
 
-The parser has a `parse` method which takes in the content.
+The Parser has a `parse` method which takes in the content.
 
 ## Parsing basic values
 Say we want to read the file `myConfig.oconf`. To do that we'll need to get the content of the file and pass it to the `parse` method.  
