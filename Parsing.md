@@ -98,4 +98,49 @@ myFirstSection.anotherSection.anotherIntValue = 4321
 myFirstSection.anotherSection.anotherBoolean = false
 myFirstSection.anotherSection.anotherFloat = 3.14
 ```
-As you can see, nested values are accessed by separating the parents and key using dots.
+As you can see, nested values are accessed by separating the parents and key using dots.  
+
+Ok so we can parse values, but what about arrays of values? Can we do those too?
+
+## Arrays
+We can parse arrays, and it's very easy!  
+Let's try replacing the contents of `myConfig.oconf` with this:
+```
+myIntArray = Tint [
+    1234
+    4321
+    6789
+    9876
+]
+```
+It's exactly like with normal values, just arrays need to define their type (prefixed with `T`) and the content is surrounded with [...].  
+Supported types are:
+- string
+- int
+- float
+- boolean
+So now when we run our code, it should output something like this:
+```
+myIntArray = [Ljava.lang.Object;@470734c3
+```
+Which... I guess isn't that helpful as it just says it's an object array...  
+Well we can use the `ArrayUtils` class to convert the value of `myIntArray` to an int array and loop through its values and print them like this:
+```java
+Object object = parsedContent.get("myIntArray");
+int[] intArray = ArrayUtils.castToInt(object);
+for (int value : intArray) {
+    System.out.println(value);
+}
+```
+Now it outputs the following: 
+```
+1234
+4321
+6789
+9876
+```
+Which is, in fact, what we had in the config file!  
+
+Ok, we have basic values, we have nesting and we have arrays. Is there anything else?  
+Well yes, as I mentioned at the start, we can also have Object!  
+You can continue learning about Objects [here](TODO)!
