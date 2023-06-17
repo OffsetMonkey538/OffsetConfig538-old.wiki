@@ -142,4 +142,4 @@ It's exactly like with normal values, just arrays need to define their type (pre
 
 Ok, we have basic values, we have nesting and we have arrays. Is there anything else?  
 Well yes, as I mentioned at the start, we can also have Object!  
-You can continue learning about Objects [here](TODO)!
+You can continue learning about Objects [here](Objects)!
