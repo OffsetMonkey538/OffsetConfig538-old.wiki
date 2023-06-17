@@ -112,3 +112,34 @@ myFirstSection:
         anotherFloat = 3.14
 
 ```
+
+Ok so we can generate values, but what about arrays of values? Can we do those too?
+
+## Arrays
+We can generate arrays, and it's actually very easy!  
+It's exactly like normal values, just with arrays.  
+
+We just need to use the following code for populating our Map:
+```java
+entries.put("myIntArray", new int[] {
+    1234,
+    4321,
+    6789,
+    9876
+});
+```
+And we should get the following content in our `myConfig.oconf` file: 
+```
+myIntArray = Tint [
+    1234
+    4321
+    6789
+    9876
+]
+
+```
+It's exactly like with normal values, just arrays need to define their type (prefixed with `T`) and the content is surrounded with [...].
+
+Ok, we have basic values, we have nesting and we have arrays. Is there anything else?  
+Well yes, as I mentioned at the start, we can also have Object!  
+You can continue learning about Objects [here](TODO)!
