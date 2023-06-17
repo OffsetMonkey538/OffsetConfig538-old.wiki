@@ -118,7 +118,8 @@ Supported types are:
 - string
 - int
 - float
-- boolean  
+- boolean
+
 So now when we run our code, it should output something like this:
 ```
 myIntArray = [Ljava.lang.Object;@470734c3
